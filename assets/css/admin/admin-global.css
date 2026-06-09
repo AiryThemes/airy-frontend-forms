@@ -1,0 +1,117 @@
+/**
+ * Admin Global Styles
+ *
+ * @package Airy_Frontend_Forms
+ */
+
+/* Admin Menu Icon */
+#adminmenu .toplevel_page_affcf-forms .dashicons-feedback:before {
+	color: #82878c;
+}
+
+#adminmenu .toplevel_page_affcf-forms:hover .dashicons-feedback:before,
+#adminmenu .toplevel_page_affcf-forms.current .dashicons-feedback:before {
+	color: #fff;
+}
+
+/* Empty State */
+.affcf-empty-state {
+	text-align: center;
+	padding: 80px 20px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.affcf-empty-state-icon .dashicons {
+	font-size: 120px;
+	width: 120px;
+	height: 120px;
+	color: #ddd;
+}
+
+/* Status Badges */
+.affcf-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.affcf-badge-success {
+	background: #d4edda;
+	color: #155724;
+}
+
+.affcf-badge-inactive {
+	background: #f8d7da;
+	color: #721c24;
+}
+
+/* Copy Shortcode Button */
+.affcf-copy-shortcode {
+	margin-left: 8px;
+	vertical-align: middle;
+}
+
+.affcf-copy-shortcode .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+	margin-right: 4px;
+}
+
+/* Form Sections */
+.affcf-form-section {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	padding: 20px;
+	margin: 20px 0;
+}
+
+.affcf-form-section h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+/* Field Groups */
+.affcf-field-group {
+	margin: 15px 0;
+	padding: 15px;
+	border: 1px solid #ddd;
+	background: #f9f9f9;
+}
+
+.affcf-field-group h3 {
+	margin: 0 0 10px 0;
+}
+
+.affcf-fields {
+	padding-left: 20px;
+}
+
+.affcf-field {
+	padding: 5px 0;
+}
+
+.field-type {
+	color: #666;
+	font-size: 11px;
+}
+
+/* Loading State */
+.affcf-loading {
+	text-align: center;
+	padding: 40px;
+}
+
+.affcf-loading .spinner {
+	float: none;
+	margin: 0 auto;
+}
+
+.required {
+	color: #d63638;
+}

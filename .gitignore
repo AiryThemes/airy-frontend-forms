@@ -1,0 +1,15 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build output
+/build/
+*.zip
+
+# Editor / OS / local tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.csv
