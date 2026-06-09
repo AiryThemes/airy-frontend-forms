@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<ruleset name="Airy Frontend Forms">
+	<description>Coding standards for the Airy Frontend Forms plugin (WordPress / WPCS).</description>
+
+	<!-- Scan the plugin directory. -->
+	<file>.</file>
+
+	<!-- Only PHP files. -->
+	<arg name="extensions" value="php"/>
+	<!-- Show sniff codes and progress. -->
+	<arg value="ps"/>
+
+	<!-- Things to ignore. -->
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+
+	<!-- Base ruleset. -->
+	<rule ref="WordPress"/>
+
+	<!-- Project configuration. -->
+	<config name="minimum_wp_version" value="6.8"/>
+
+	<!-- Text domain for i18n checks. -->
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="airy-frontend-forms"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- Global prefixes for the plugin. -->
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="affcf"/>
+				<element value="AFFCF"/>
+				<element value="Airy_Frontend_Forms"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!--
+		The main plugin file conventionally contains both the bootstrap
+		function and the main plugin class, and is named after the plugin.
+	-->
+	<rule ref="WordPress.Files.FileName.InvalidClassFileName">
+		<exclude-pattern>airy-frontend-forms.php</exclude-pattern>
+	</rule>
+	<rule ref="Universal.Files.SeparateFunctionsFromOO.Mixed">
+		<exclude-pattern>airy-frontend-forms.php</exclude-pattern>
+	</rule>
+
+	<!--
+		uninstall.php intentionally keeps commented reference blocks documenting
+		how to fully remove all plugin data; they are not dead code to be removed.
+	-->
+	<rule ref="Squiz.PHP.CommentedOutCode.Found">
+		<exclude-pattern>uninstall.php</exclude-pattern>
+	</rule>
+</ruleset>
